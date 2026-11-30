@@ -1,12 +1,12 @@
 {
   "name": "Toffee Live TV Channels Playlist",
   "creator": "@kgkaku",
-  "generated_on": "30-11-2026 at 03:57:25 AM",
+  "generated_on": "30-11-2026 at 03:01:04 PM",
   "total_channels": 78,
   "active_channels": 78,
   "skipped_no_slug": 2,
-  "live_events": 3,
-  "normal_channels": 75,
+  "live_events": 1,
+  "normal_channels": 77,
   "channels": [
     {
       "category_name": "Live TV",
@@ -19,26 +19,8 @@
     },
     {
       "category_name": "Live TV",
-      "name": "EPL channel 8",
-      "link": "https://mprod-cdn.toffeelive.com/live/match-8/index.m3u8",
-      "headers": {
-        "cookie": ""
-      },
-      "logo": "https://assets-prod.services.toffeelive.com/f_png,w_300,q_85/x3volpsBcqxnFHJBS5w8/posters/559dc86b-ddfb-4656-83b9-335bda2f87b6.png"
-    },
-    {
-      "category_name": "Live TV",
-      "name": "EPL channel 7",
-      "link": "https://mprod-cdn.toffeelive.com/live/match-7/index.m3u8",
-      "headers": {
-        "cookie": ""
-      },
-      "logo": "https://assets-prod.services.toffeelive.com/f_png,w_300,q_85/li_llpsBNnOkwJLWzf3P/posters/69ef29dd-d69f-4615-92bb-b16e1038dfec.png"
-    },
-    {
-      "category_name": "Live TV",
       "name": "Global TV",
-      "link": "https://prod-linear-media.toffeelive.com/cdn/live/globaltv/playlist.m3u8?edge-cache-token=Expires=1796014624~Starts=1796011024~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiNGYzOTVhZTItMTViNi00MDBhLWE2MDgtMTE5OWE3N2U5MzZkIn0~Signature=byrYhg2iV1SdUjP3QmSC8poKCfKgGUJlYtJqQyY92FPrh8oDMtnc_dTs-fjvQIRBkoHPyVPgMNpw0kHyoVH8Cw",
+      "link": "https://prod-linear-media.toffeelive.com/cdn/live/globaltv/playlist.m3u8?edge-cache-token=Expires=1796054441~Starts=1796050841~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiYzk1MWE3ZGEtODFmYS00OTk5LTk2YjUtNzgyYmVjYzI0ZjNkIn0~Signature=bppVWGgbyY4n9TXQCl_jYcLl2_DPg1G_MRKBMUFvmsOXmxnKQwi0kzbQ51b0xEKiowLG74VRjT9jLWDN8CVWAw",
       "headers": {
         "cookie": ""
       },
@@ -47,7 +29,7 @@
     {
       "category_name": "Live TV",
       "name": "Channel S",
-      "link": "https://prod-linear-media.toffeelive.com/cdn/live/channel_s_tv/playlist.m3u8?edge-cache-token=Expires=1796014624~Starts=1796011024~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiNGYzOTVhZTItMTViNi00MDBhLWE2MDgtMTE5OWE3N2U5MzZkIn0~Signature=byrYhg2iV1SdUjP3QmSC8poKCfKgGUJlYtJqQyY92FPrh8oDMtnc_dTs-fjvQIRBkoHPyVPgMNpw0kHyoVH8Cw",
+      "link": "https://prod-linear-media.toffeelive.com/cdn/live/channel_s_tv/playlist.m3u8?edge-cache-token=Expires=1796054442~Starts=1796050842~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiYzk1MWE3ZGEtODFmYS00OTk5LTk2YjUtNzgyYmVjYzI0ZjNkIn0~Signature=S1WbwzFT-OmjIcM918FUG36jynwKwV519W6HZ3kz8A8z2wEaHJQ3CdfF1l3jHrjAbZUV9wAZ3QdStvMdz2-ECQ",
       "headers": {
         "cookie": ""
       },
@@ -56,7 +38,7 @@
     {
       "category_name": "Live TV",
       "name": "Mohona TV",
-      "link": "https://prod-linear-media.toffeelive.com/cdn/live/mohona_tv/playlist.m3u8?edge-cache-token=Expires=1796014625~Starts=1796011025~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiNGYzOTVhZTItMTViNi00MDBhLWE2MDgtMTE5OWE3N2U5MzZkIn0~Signature=C9z9OCJcofsvDuTOlVTUJ99Gb7zfScMWHUT6yxUpF4hezsgkBX7uVeqExHhcpyAAxTM95-b22Oek6JrSLEqUDA",
+      "link": "https://prod-linear-media.toffeelive.com/cdn/live/mohona_tv/playlist.m3u8?edge-cache-token=Expires=1796054442~Starts=1796050842~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiYzk1MWE3ZGEtODFmYS00OTk5LTk2YjUtNzgyYmVjYzI0ZjNkIn0~Signature=S1WbwzFT-OmjIcM918FUG36jynwKwV519W6HZ3kz8A8z2wEaHJQ3CdfF1l3jHrjAbZUV9wAZ3QdStvMdz2-ECQ",
       "headers": {
         "cookie": ""
       },
@@ -65,7 +47,7 @@
     {
       "category_name": "Live TV",
       "name": "Movie Bangla",
-      "link": "https://prod-linear-media.toffeelive.com/cdn/live/movie_bangla/playlist.m3u8?edge-cache-token=Expires=1796014625~Starts=1796011025~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiNGYzOTVhZTItMTViNi00MDBhLWE2MDgtMTE5OWE3N2U5MzZkIn0~Signature=C9z9OCJcofsvDuTOlVTUJ99Gb7zfScMWHUT6yxUpF4hezsgkBX7uVeqExHhcpyAAxTM95-b22Oek6JrSLEqUDA",
+      "link": "https://prod-linear-media.toffeelive.com/cdn/live/movie_bangla/playlist.m3u8?edge-cache-token=Expires=1796054442~Starts=1796050842~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiYzk1MWE3ZGEtODFmYS00OTk5LTk2YjUtNzgyYmVjYzI0ZjNkIn0~Signature=S1WbwzFT-OmjIcM918FUG36jynwKwV519W6HZ3kz8A8z2wEaHJQ3CdfF1l3jHrjAbZUV9wAZ3QdStvMdz2-ECQ",
       "headers": {
         "cookie": ""
       },
@@ -74,7 +56,7 @@
     {
       "category_name": "Live TV",
       "name": "Nexus TV",
-      "link": "https://prod-linear-media.toffeelive.com/cdn/live/nexus_tv/playlist.m3u8?edge-cache-token=Expires=1796014625~Starts=1796011025~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiNGYzOTVhZTItMTViNi00MDBhLWE2MDgtMTE5OWE3N2U5MzZkIn0~Signature=C9z9OCJcofsvDuTOlVTUJ99Gb7zfScMWHUT6yxUpF4hezsgkBX7uVeqExHhcpyAAxTM95-b22Oek6JrSLEqUDA",
+      "link": "https://prod-linear-media.toffeelive.com/cdn/live/nexus_tv/playlist.m3u8?edge-cache-token=Expires=1796054443~Starts=1796050843~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiYzk1MWE3ZGEtODFmYS00OTk5LTk2YjUtNzgyYmVjYzI0ZjNkIn0~Signature=5ylDKlioxeLlMSK9Lvz12mAMqW4CHjQ4KoSUBVDYT9SCxeMpqicCRiGhbmPIkNRjB6qYUO1Ns7ko8WKkhcByBA",
       "headers": {
         "cookie": ""
       },
@@ -83,7 +65,7 @@
     {
       "category_name": "Live TV",
       "name": "Desh TV",
-      "link": "https://prod-linear-media.toffeelive.com/cdn/live/desh_tv/playlist.m3u8?edge-cache-token=Expires=1796014625~Starts=1796011025~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiNGYzOTVhZTItMTViNi00MDBhLWE2MDgtMTE5OWE3N2U5MzZkIn0~Signature=C9z9OCJcofsvDuTOlVTUJ99Gb7zfScMWHUT6yxUpF4hezsgkBX7uVeqExHhcpyAAxTM95-b22Oek6JrSLEqUDA",
+      "link": "https://prod-linear-media.toffeelive.com/cdn/live/desh_tv/playlist.m3u8?edge-cache-token=Expires=1796054443~Starts=1796050843~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiYzk1MWE3ZGEtODFmYS00OTk5LTk2YjUtNzgyYmVjYzI0ZjNkIn0~Signature=5ylDKlioxeLlMSK9Lvz12mAMqW4CHjQ4KoSUBVDYT9SCxeMpqicCRiGhbmPIkNRjB6qYUO1Ns7ko8WKkhcByBA",
       "headers": {
         "cookie": ""
       },
@@ -92,7 +74,7 @@
     {
       "category_name": "Live TV",
       "name": "Ananda TV",
-      "link": "https://prod-linear-media.toffeelive.com/cdn/live/anandatv/playlist.m3u8?edge-cache-token=Expires=1796014626~Starts=1796011026~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiNGYzOTVhZTItMTViNi00MDBhLWE2MDgtMTE5OWE3N2U5MzZkIn0~Signature=En4v3QANvY2PWCO5Mm14mJB9WSMrYf8L9ry37Dh4gxwJ4sJbYflsaY4hc8oxBjftFQrYlsiTuWwTPp8lreEKDg",
+      "link": "https://prod-linear-media.toffeelive.com/cdn/live/anandatv/playlist.m3u8?edge-cache-token=Expires=1796054443~Starts=1796050843~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiYzk1MWE3ZGEtODFmYS00OTk5LTk2YjUtNzgyYmVjYzI0ZjNkIn0~Signature=5ylDKlioxeLlMSK9Lvz12mAMqW4CHjQ4KoSUBVDYT9SCxeMpqicCRiGhbmPIkNRjB6qYUO1Ns7ko8WKkhcByBA",
       "headers": {
         "cookie": ""
       },
@@ -101,7 +83,7 @@
     {
       "category_name": "Live TV",
       "name": "Independent TV",
-      "link": "https://prod-linear-media.toffeelive.com/cdn/live/independent_tv/playlist.m3u8?edge-cache-token=Expires=1796014626~Starts=1796011026~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiNGYzOTVhZTItMTViNi00MDBhLWE2MDgtMTE5OWE3N2U5MzZkIn0~Signature=En4v3QANvY2PWCO5Mm14mJB9WSMrYf8L9ry37Dh4gxwJ4sJbYflsaY4hc8oxBjftFQrYlsiTuWwTPp8lreEKDg",
+      "link": "https://prod-linear-media.toffeelive.com/cdn/live/independent_tv/playlist.m3u8?edge-cache-token=Expires=1796054443~Starts=1796050843~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiYzk1MWE3ZGEtODFmYS00OTk5LTk2YjUtNzgyYmVjYzI0ZjNkIn0~Signature=5ylDKlioxeLlMSK9Lvz12mAMqW4CHjQ4KoSUBVDYT9SCxeMpqicCRiGhbmPIkNRjB6qYUO1Ns7ko8WKkhcByBA",
       "headers": {
         "cookie": ""
       },
@@ -110,7 +92,7 @@
     {
       "category_name": "Live TV",
       "name": "Asian TV",
-      "link": "https://prod-linear-media.toffeelive.com/cdn/live/asian_tv/playlist.m3u8?edge-cache-token=Expires=1796014626~Starts=1796011026~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiNGYzOTVhZTItMTViNi00MDBhLWE2MDgtMTE5OWE3N2U5MzZkIn0~Signature=En4v3QANvY2PWCO5Mm14mJB9WSMrYf8L9ry37Dh4gxwJ4sJbYflsaY4hc8oxBjftFQrYlsiTuWwTPp8lreEKDg",
+      "link": "https://prod-linear-media.toffeelive.com/cdn/live/asian_tv/playlist.m3u8?edge-cache-token=Expires=1796054444~Starts=1796050844~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiYzk1MWE3ZGEtODFmYS00OTk5LTk2YjUtNzgyYmVjYzI0ZjNkIn0~Signature=3-cihGI2W_oTB615pKL8EhycD1Bcf6RWBvHDO-LTz18s8m_n-mlzpsPp4zhWuS3SsNA6ZTzpozJISm3wZ2kTBA",
       "headers": {
         "cookie": ""
       },
@@ -119,7 +101,7 @@
     {
       "category_name": "Live TV",
       "name": "Ekhon TV",
-      "link": "https://prod-linear-media.toffeelive.com/cdn/live/ekhon_tv/playlist.m3u8?edge-cache-token=Expires=1796014626~Starts=1796011026~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiNGYzOTVhZTItMTViNi00MDBhLWE2MDgtMTE5OWE3N2U5MzZkIn0~Signature=En4v3QANvY2PWCO5Mm14mJB9WSMrYf8L9ry37Dh4gxwJ4sJbYflsaY4hc8oxBjftFQrYlsiTuWwTPp8lreEKDg",
+      "link": "https://prod-linear-media.toffeelive.com/cdn/live/ekhon_tv/playlist.m3u8?edge-cache-token=Expires=1796054444~Starts=1796050844~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiYzk1MWE3ZGEtODFmYS00OTk5LTk2YjUtNzgyYmVjYzI0ZjNkIn0~Signature=3-cihGI2W_oTB615pKL8EhycD1Bcf6RWBvHDO-LTz18s8m_n-mlzpsPp4zhWuS3SsNA6ZTzpozJISm3wZ2kTBA",
       "headers": {
         "cookie": ""
       },
@@ -128,7 +110,7 @@
     {
       "category_name": "Live TV",
       "name": "Islamic TV",
-      "link": "https://prod-linear-media.toffeelive.com/cdn/live/islamic_tv/playlist.m3u8?edge-cache-token=Expires=1796014627~Starts=1796011027~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiNGYzOTVhZTItMTViNi00MDBhLWE2MDgtMTE5OWE3N2U5MzZkIn0~Signature=0N1Fiz1wTb9EJAW3pFZH2S_G_5g4TR6ziuNolWXbat3drhxsCWIvWYh2JY6VB-eqnKKbeQ1_mQKuGHi4_8K7Dw",
+      "link": "https://prod-linear-media.toffeelive.com/cdn/live/islamic_tv/playlist.m3u8?edge-cache-token=Expires=1796054444~Starts=1796050844~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiYzk1MWE3ZGEtODFmYS00OTk5LTk2YjUtNzgyYmVjYzI0ZjNkIn0~Signature=3-cihGI2W_oTB615pKL8EhycD1Bcf6RWBvHDO-LTz18s8m_n-mlzpsPp4zhWuS3SsNA6ZTzpozJISm3wZ2kTBA",
       "headers": {
         "cookie": ""
       },
@@ -137,7 +119,7 @@
     {
       "category_name": "Live TV",
       "name": "Rajdhani TV",
-      "link": "https://prod-linear-media.toffeelive.com/cdn/live/rajdhani_tv/playlist.m3u8?edge-cache-token=Expires=1796014627~Starts=1796011027~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiNGYzOTVhZTItMTViNi00MDBhLWE2MDgtMTE5OWE3N2U5MzZkIn0~Signature=0N1Fiz1wTb9EJAW3pFZH2S_G_5g4TR6ziuNolWXbat3drhxsCWIvWYh2JY6VB-eqnKKbeQ1_mQKuGHi4_8K7Dw",
+      "link": "https://prod-linear-media.toffeelive.com/cdn/live/rajdhani_tv/playlist.m3u8?edge-cache-token=Expires=1796054444~Starts=1796050844~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiYzk1MWE3ZGEtODFmYS00OTk5LTk2YjUtNzgyYmVjYzI0ZjNkIn0~Signature=3-cihGI2W_oTB615pKL8EhycD1Bcf6RWBvHDO-LTz18s8m_n-mlzpsPp4zhWuS3SsNA6ZTzpozJISm3wZ2kTBA",
       "headers": {
         "cookie": ""
       },
@@ -146,7 +128,7 @@
     {
       "category_name": "Live TV",
       "name": "Channel i",
-      "link": "https://prod-linear-media.toffeelive.com/cdn/live/channel_i/playlist.m3u8?edge-cache-token=Expires=1796014627~Starts=1796011027~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiNGYzOTVhZTItMTViNi00MDBhLWE2MDgtMTE5OWE3N2U5MzZkIn0~Signature=0N1Fiz1wTb9EJAW3pFZH2S_G_5g4TR6ziuNolWXbat3drhxsCWIvWYh2JY6VB-eqnKKbeQ1_mQKuGHi4_8K7Dw",
+      "link": "https://prod-linear-media.toffeelive.com/cdn/live/channel_i/playlist.m3u8?edge-cache-token=Expires=1796054445~Starts=1796050845~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiYzk1MWE3ZGEtODFmYS00OTk5LTk2YjUtNzgyYmVjYzI0ZjNkIn0~Signature=GxFT-YUNfRORV8eF680yqy-s8zbjFXM8gev-vjL7QvbKX7qRPudU2OWm0eaeNeMetoEWtZWVy4akjnUvpWEUBA",
       "headers": {
         "cookie": ""
       },
@@ -155,7 +137,7 @@
     {
       "category_name": "Live TV",
       "name": "Jamuna TV",
-      "link": "https://prod-linear-media.toffeelive.com/cdn/live/jamuna_tv/playlist.m3u8?edge-cache-token=Expires=1796014628~Starts=1796011028~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiNGYzOTVhZTItMTViNi00MDBhLWE2MDgtMTE5OWE3N2U5MzZkIn0~Signature=Zlg7_jI-kt31AKKpP03GdEBWBjUxKDvNEVjMUmHnMU9t9Na-T7m3G9wcgStjyIvZQZ5ChLoX8L870StvnCTNAg",
+      "link": "https://prod-linear-media.toffeelive.com/cdn/live/jamuna_tv/playlist.m3u8?edge-cache-token=Expires=1796054445~Starts=1796050845~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiYzk1MWE3ZGEtODFmYS00OTk5LTk2YjUtNzgyYmVjYzI0ZjNkIn0~Signature=GxFT-YUNfRORV8eF680yqy-s8zbjFXM8gev-vjL7QvbKX7qRPudU2OWm0eaeNeMetoEWtZWVy4akjnUvpWEUBA",
       "headers": {
         "cookie": ""
       },
@@ -173,7 +155,7 @@
     {
       "category_name": "Live TV",
       "name": "Sony BBC Earth HD",
-      "link": "https://prod-linear-media.toffeelive.com/cdn/live/sonybbc_earth_hd/playlist.m3u8?edge-cache-token=Expires=1796014628~Starts=1796011028~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiNGYzOTVhZTItMTViNi00MDBhLWE2MDgtMTE5OWE3N2U5MzZkIn0~Signature=Zlg7_jI-kt31AKKpP03GdEBWBjUxKDvNEVjMUmHnMU9t9Na-T7m3G9wcgStjyIvZQZ5ChLoX8L870StvnCTNAg",
+      "link": "https://prod-linear-media.toffeelive.com/cdn/live/sonybbc_earth_hd/playlist.m3u8?edge-cache-token=Expires=1796054446~Starts=1796050846~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiYzk1MWE3ZGEtODFmYS00OTk5LTk2YjUtNzgyYmVjYzI0ZjNkIn0~Signature=FxH7nD3X9QlcGuGj_Qgr1Ew2BOtBNhdshWA0OyUSEHLwd0tyOqF3aApv3nITtJls6KkzOUb3Srtgglxga0kdAA",
       "headers": {
         "cookie": ""
       },
@@ -182,7 +164,7 @@
     {
       "category_name": "Live TV",
       "name": "Sony MAX 2",
-      "link": "https://prod-linear-media.toffeelive.com/cdn/live/sonymax_2/playlist.m3u8?edge-cache-token=Expires=1796014628~Starts=1796011028~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiNGYzOTVhZTItMTViNi00MDBhLWE2MDgtMTE5OWE3N2U5MzZkIn0~Signature=Zlg7_jI-kt31AKKpP03GdEBWBjUxKDvNEVjMUmHnMU9t9Na-T7m3G9wcgStjyIvZQZ5ChLoX8L870StvnCTNAg",
+      "link": "https://prod-linear-media.toffeelive.com/cdn/live/sonymax_2/playlist.m3u8?edge-cache-token=Expires=1796054446~Starts=1796050846~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiYzk1MWE3ZGEtODFmYS00OTk5LTk2YjUtNzgyYmVjYzI0ZjNkIn0~Signature=FxH7nD3X9QlcGuGj_Qgr1Ew2BOtBNhdshWA0OyUSEHLwd0tyOqF3aApv3nITtJls6KkzOUb3Srtgglxga0kdAA",
       "headers": {
         "cookie": ""
       },
@@ -191,7 +173,7 @@
     {
       "category_name": "Live TV",
       "name": "Sony YAY",
-      "link": "https://prod-linear-media.toffeelive.com/cdn/live/sonyyay/playlist.m3u8?edge-cache-token=Expires=1796014629~Starts=1796011029~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiNGYzOTVhZTItMTViNi00MDBhLWE2MDgtMTE5OWE3N2U5MzZkIn0~Signature=kIKC0h0kMwc1k34qJIIYTaH0AVzpsyjIkF2ZRWckopK0AuICynUtG9LxnH7dH5usacnxnGYZ2JvUQZ99n4V7DQ",
+      "link": "https://prod-linear-media.toffeelive.com/cdn/live/sonyyay/playlist.m3u8?edge-cache-token=Expires=1796054446~Starts=1796050846~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiYzk1MWE3ZGEtODFmYS00OTk5LTk2YjUtNzgyYmVjYzI0ZjNkIn0~Signature=FxH7nD3X9QlcGuGj_Qgr1Ew2BOtBNhdshWA0OyUSEHLwd0tyOqF3aApv3nITtJls6KkzOUb3Srtgglxga0kdAA",
       "headers": {
         "cookie": ""
       },
@@ -200,7 +182,7 @@
     {
       "category_name": "Live TV",
       "name": "WC Match Recap",
-      "link": "https://prod-linear-media.toffeelive.com/cdn/live/fifa_world_cup/playlist.m3u8?edge-cache-token=Expires=1796014629~Starts=1796011029~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiNGYzOTVhZTItMTViNi00MDBhLWE2MDgtMTE5OWE3N2U5MzZkIn0~Signature=kIKC0h0kMwc1k34qJIIYTaH0AVzpsyjIkF2ZRWckopK0AuICynUtG9LxnH7dH5usacnxnGYZ2JvUQZ99n4V7DQ",
+      "link": "https://prod-linear-media.toffeelive.com/cdn/live/fifa_world_cup/playlist.m3u8?edge-cache-token=Expires=1796054446~Starts=1796050846~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiYzk1MWE3ZGEtODFmYS00OTk5LTk2YjUtNzgyYmVjYzI0ZjNkIn0~Signature=FxH7nD3X9QlcGuGj_Qgr1Ew2BOtBNhdshWA0OyUSEHLwd0tyOqF3aApv3nITtJls6KkzOUb3Srtgglxga0kdAA",
       "headers": {
         "cookie": ""
       },
@@ -209,7 +191,7 @@
     {
       "category_name": "Live TV",
       "name": "Somoy TV",
-      "link": "https://prod-linear-media.toffeelive.com/cdn/live/somoy_tv/playlist.m3u8?edge-cache-token=Expires=1796014629~Starts=1796011029~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiNGYzOTVhZTItMTViNi00MDBhLWE2MDgtMTE5OWE3N2U5MzZkIn0~Signature=kIKC0h0kMwc1k34qJIIYTaH0AVzpsyjIkF2ZRWckopK0AuICynUtG9LxnH7dH5usacnxnGYZ2JvUQZ99n4V7DQ",
+      "link": "https://prod-linear-media.toffeelive.com/cdn/live/somoy_tv/playlist.m3u8?edge-cache-token=Expires=1796054447~Starts=1796050847~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiYzk1MWE3ZGEtODFmYS00OTk5LTk2YjUtNzgyYmVjYzI0ZjNkIn0~Signature=JDYuugxaYwx-4szdxiN31o4dGNhFQYNUw-l6hLZOdlPkzeVojOEMyDmIZS-IcyWEV5L09itq9qWsWK2QCRjYAw",
       "headers": {
         "cookie": ""
       },
@@ -218,7 +200,7 @@
     {
       "category_name": "Live TV",
       "name": "Toffee TV",
-      "link": "https://prod-linear-media.toffeelive.com/cdn/live/toffee_drama/playlist.m3u8?edge-cache-token=Expires=1796014629~Starts=1796011029~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiNGYzOTVhZTItMTViNi00MDBhLWE2MDgtMTE5OWE3N2U5MzZkIn0~Signature=kIKC0h0kMwc1k34qJIIYTaH0AVzpsyjIkF2ZRWckopK0AuICynUtG9LxnH7dH5usacnxnGYZ2JvUQZ99n4V7DQ",
+      "link": "https://prod-linear-media.toffeelive.com/cdn/live/toffee_drama/playlist.m3u8?edge-cache-token=Expires=1796054447~Starts=1796050847~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiYzk1MWE3ZGEtODFmYS00OTk5LTk2YjUtNzgyYmVjYzI0ZjNkIn0~Signature=JDYuugxaYwx-4szdxiN31o4dGNhFQYNUw-l6hLZOdlPkzeVojOEMyDmIZS-IcyWEV5L09itq9qWsWK2QCRjYAw",
       "headers": {
         "cookie": ""
       },
@@ -236,7 +218,7 @@
     {
       "category_name": "Live TV",
       "name": "Toffee Movies",
-      "link": "https://prod-linear-media.toffeelive.com/cdn/live/toffee_movie/playlist.m3u8?edge-cache-token=Expires=1796014630~Starts=1796011030~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiNGYzOTVhZTItMTViNi00MDBhLWE2MDgtMTE5OWE3N2U5MzZkIn0~Signature=a5o8aZYtrE8rQRgAp1_g-StSGoyZ6cdbODlvpZCYuGZJbtM05BaARkEkqPuDQC6cpiN1RxW9cPUDSnQpvkvMCA",
+      "link": "https://prod-linear-media.toffeelive.com/cdn/live/toffee_movie/playlist.m3u8?edge-cache-token=Expires=1796054448~Starts=1796050848~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiYzk1MWE3ZGEtODFmYS00OTk5LTk2YjUtNzgyYmVjYzI0ZjNkIn0~Signature=_FVbT_moe_bsYlwGruiupxRWgY3hThsPa0YuoiK82N9PVdsX_9iZ80MIqVJ_pFu1fsaVarJS60cJZpsQjWxmDg",
       "headers": {
         "cookie": ""
       },
@@ -281,7 +263,7 @@
     {
       "category_name": "Live TV",
       "name": "&TV HD",
-      "link": "https://prod-linear-media.toffeelive.com/cdn/live/and_tv_hd/playlist.m3u8?edge-cache-token=Expires=1796014631~Starts=1796011031~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiNGYzOTVhZTItMTViNi00MDBhLWE2MDgtMTE5OWE3N2U5MzZkIn0~Signature=65WuFrLErDEiwc8D_1sxYlzaR0L_hSZCLF6XjWeBG6We0vJ89CkdQPOcqdll8cUfSWuc70KYa-lxkspVFwwZCw",
+      "link": "https://prod-linear-media.toffeelive.com/cdn/live/and_tv_hd/playlist.m3u8?edge-cache-token=Expires=1796054449~Starts=1796050849~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiYzk1MWE3ZGEtODFmYS00OTk5LTk2YjUtNzgyYmVjYzI0ZjNkIn0~Signature=8mcPGeooi7u_anTVT9-CkBsXRYvhgDia9l4rhvdoVeefxapJEmzGM1jvzd4umq7YJzeGczbuoKBKp1qLWZnbCQ",
       "headers": {
         "cookie": ""
       },
@@ -290,7 +272,7 @@
     {
       "category_name": "Live TV",
       "name": "Sony Ten Cricket",
-      "link": "https://prod-linear-media.toffeelive.com/cdn/live/ten_cricket/playlist.m3u8?edge-cache-token=Expires=1796014632~Starts=1796011032~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiNGYzOTVhZTItMTViNi00MDBhLWE2MDgtMTE5OWE3N2U5MzZkIn0~Signature=7pbipc59DrlpST2cT77MK2_BXWIptZzHqH2Yx1YiM6V8uDKzXJqQtxEEJ_jZhW_SZKFIAWrcLZJSE5ACwlNKDg",
+      "link": "https://prod-linear-media.toffeelive.com/cdn/live/ten_cricket/playlist.m3u8?edge-cache-token=Expires=1796054449~Starts=1796050849~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiYzk1MWE3ZGEtODFmYS00OTk5LTk2YjUtNzgyYmVjYzI0ZjNkIn0~Signature=8mcPGeooi7u_anTVT9-CkBsXRYvhgDia9l4rhvdoVeefxapJEmzGM1jvzd4umq7YJzeGczbuoKBKp1qLWZnbCQ",
       "headers": {
         "cookie": ""
       },
@@ -299,7 +281,7 @@
     {
       "category_name": "Live TV",
       "name": "NTV",
-      "link": "https://prod-linear-media.toffeelive.com/cdn/live/n_tv/playlist.m3u8?edge-cache-token=Expires=1796014632~Starts=1796011032~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiNGYzOTVhZTItMTViNi00MDBhLWE2MDgtMTE5OWE3N2U5MzZkIn0~Signature=7pbipc59DrlpST2cT77MK2_BXWIptZzHqH2Yx1YiM6V8uDKzXJqQtxEEJ_jZhW_SZKFIAWrcLZJSE5ACwlNKDg",
+      "link": "https://prod-linear-media.toffeelive.com/cdn/live/n_tv/playlist.m3u8?edge-cache-token=Expires=1796054449~Starts=1796050849~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiYzk1MWE3ZGEtODFmYS00OTk5LTk2YjUtNzgyYmVjYzI0ZjNkIn0~Signature=8mcPGeooi7u_anTVT9-CkBsXRYvhgDia9l4rhvdoVeefxapJEmzGM1jvzd4umq7YJzeGczbuoKBKp1qLWZnbCQ",
       "headers": {
         "cookie": ""
       },
@@ -308,7 +290,7 @@
     {
       "category_name": "Live TV",
       "name": "Bijoy TV",
-      "link": "https://prod-linear-media.toffeelive.com/cdn/live/bijoytv/playlist.m3u8?edge-cache-token=Expires=1796014632~Starts=1796011032~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiNGYzOTVhZTItMTViNi00MDBhLWE2MDgtMTE5OWE3N2U5MzZkIn0~Signature=7pbipc59DrlpST2cT77MK2_BXWIptZzHqH2Yx1YiM6V8uDKzXJqQtxEEJ_jZhW_SZKFIAWrcLZJSE5ACwlNKDg",
+      "link": "https://prod-linear-media.toffeelive.com/cdn/live/bijoytv/playlist.m3u8?edge-cache-token=Expires=1796054450~Starts=1796050850~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiYzk1MWE3ZGEtODFmYS00OTk5LTk2YjUtNzgyYmVjYzI0ZjNkIn0~Signature=97jNL2uXXxZHKpBFmlUbKBj7PSLHoU2AInkjIiCRLhLTBrEYfNen1tv1cVKR8se6vqSwyeTUDOKYMTkHhswLAg",
       "headers": {
         "cookie": ""
       },
@@ -317,7 +299,7 @@
     {
       "category_name": "Live TV",
       "name": "AWSN TV",
-      "link": "https://prod-linear-media.toffeelive.com/cdn/live/awsn/playlist.m3u8?edge-cache-token=Expires=1796014632~Starts=1796011032~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiNGYzOTVhZTItMTViNi00MDBhLWE2MDgtMTE5OWE3N2U5MzZkIn0~Signature=7pbipc59DrlpST2cT77MK2_BXWIptZzHqH2Yx1YiM6V8uDKzXJqQtxEEJ_jZhW_SZKFIAWrcLZJSE5ACwlNKDg",
+      "link": "https://prod-linear-media.toffeelive.com/cdn/live/awsn/playlist.m3u8?edge-cache-token=Expires=1796054450~Starts=1796050850~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiYzk1MWE3ZGEtODFmYS00OTk5LTk2YjUtNzgyYmVjYzI0ZjNkIn0~Signature=97jNL2uXXxZHKpBFmlUbKBj7PSLHoU2AInkjIiCRLhLTBrEYfNen1tv1cVKR8se6vqSwyeTUDOKYMTkHhswLAg",
       "headers": {
         "cookie": ""
       },
@@ -515,7 +497,7 @@
     {
       "category_name": "Live TV",
       "name": "TEST SRT-2",
-      "link": "https://prod-cdn01-live.toffeelive.com/live/Test-SRT-2/index.m3u8?edge-cache-token=Expires=1796018239~Starts=1796011039~URLPrefix=aHR0cHM6Ly9wcm9kLWNkbjAxLWxpdmUudG9mZmVlbGl2ZS5jb20~Data=eyJzdWJzY3JpYmVyX2lkIjoiNGYzOTVhZTItMTViNi00MDBhLWE2MDgtMTE5OWE3N2U5MzZkIn0~Signature=GKAFiO0V2GFBosCsWMd6QQCeRU0dhfJB6sxLnjTsRHEW6ZdWp5M_OzyAiSq62HTINTEOqm5LNTvDIuiCbK-XCg",
+      "link": "https://prod-cdn01-live.toffeelive.com/live/Test-SRT-2/index.m3u8?edge-cache-token=Expires=1796058057~Starts=1796050857~URLPrefix=aHR0cHM6Ly9wcm9kLWNkbjAxLWxpdmUudG9mZmVlbGl2ZS5jb20~Data=eyJzdWJzY3JpYmVyX2lkIjoiYzk1MWE3ZGEtODFmYS00OTk5LTk2YjUtNzgyYmVjYzI0ZjNkIn0~Signature=8BloLaYtm-Mdf2SmWGU3To87u_veZWnBv6-CuiJvUZWZXkA6vwxj_0YzwQSY0CJjxNuj3O4DqzWjwKzubdzvDQ",
       "headers": {
         "cookie": ""
       },
@@ -524,7 +506,7 @@
     {
       "category_name": "Live TV",
       "name": "Bangla TV",
-      "link": "https://prod-linear-media.toffeelive.com/cdn/live/bangla_tv/playlist.m3u8?edge-cache-token=Expires=1796014639~Starts=1796011039~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiNGYzOTVhZTItMTViNi00MDBhLWE2MDgtMTE5OWE3N2U5MzZkIn0~Signature=ISYTs-ASFk4v8II6RoEilpCPbXjyuDUhvznPUtvj8T8IwKEiXGEeGUqzMsO1PmMiPJEZJLGKJrwCAw727ogjBA",
+      "link": "https://prod-linear-media.toffeelive.com/cdn/live/bangla_tv/playlist.m3u8?edge-cache-token=Expires=1796054457~Starts=1796050857~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiYzk1MWE3ZGEtODFmYS00OTk5LTk2YjUtNzgyYmVjYzI0ZjNkIn0~Signature=2iv__S6nst_NKeocVtNgEqHMY6yEO8B4yIt59NbgC_afA6hp_uAWteNjz-yZ18nGQxWspB5ymNDvxGfHgx3RCw",
       "headers": {
         "cookie": ""
       },
@@ -533,7 +515,7 @@
     {
       "category_name": "Live TV",
       "name": "TEST SRT",
-      "link": "https://prod-cdn01-live.toffeelive.com/live/Test-SRT-New/index.m3u8?edge-cache-token=Expires=1796018240~Starts=1796011040~URLPrefix=aHR0cHM6Ly9wcm9kLWNkbjAxLWxpdmUudG9mZmVlbGl2ZS5jb20~Data=eyJzdWJzY3JpYmVyX2lkIjoiNGYzOTVhZTItMTViNi00MDBhLWE2MDgtMTE5OWE3N2U5MzZkIn0~Signature=d8oqvXBSRXwU5ojv4soGASnAzBGy3XpSJQQuLPHtS7vCw3yp6B4YIWhEmqqsBjALSE2CDCXW2gOzNJDHa0wxAg",
+      "link": "https://prod-cdn01-live.toffeelive.com/live/Test-SRT-New/index.m3u8?edge-cache-token=Expires=1796058057~Starts=1796050857~URLPrefix=aHR0cHM6Ly9wcm9kLWNkbjAxLWxpdmUudG9mZmVlbGl2ZS5jb20~Data=eyJzdWJzY3JpYmVyX2lkIjoiYzk1MWE3ZGEtODFmYS00OTk5LTk2YjUtNzgyYmVjYzI0ZjNkIn0~Signature=8BloLaYtm-Mdf2SmWGU3To87u_veZWnBv6-CuiJvUZWZXkA6vwxj_0YzwQSY0CJjxNuj3O4DqzWjwKzubdzvDQ",
       "headers": {
         "cookie": ""
       },
@@ -560,7 +542,7 @@
     {
       "category_name": "Live TV",
       "name": "Sony Entertainment Television",
-      "link": "https://prod-linear-media.toffeelive.com/cdn/live/sony_entertainment/playlist.m3u8?edge-cache-token=Expires=1796014640~Starts=1796011040~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiNGYzOTVhZTItMTViNi00MDBhLWE2MDgtMTE5OWE3N2U5MzZkIn0~Signature=r1iGZhQkp4d-6NQtdGcC0jq0m2kg564K_roKVk0thzrIutOWm7RxVwT0bMG2qkEeDlgsz5bRph-mNI1eaFW9Dg",
+      "link": "https://prod-linear-media.toffeelive.com/cdn/live/sony_entertainment/playlist.m3u8?edge-cache-token=Expires=1796054458~Starts=1796050858~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiYzk1MWE3ZGEtODFmYS00OTk5LTk2YjUtNzgyYmVjYzI0ZjNkIn0~Signature=qEUvRxKaN-MXcezjR8WQrpfS_n9iMfSBiL0XpybilGURD5FdWo1KyBBVaXrdE8ht9sKvLEcWSEmENYUux1ElBg",
       "headers": {
         "cookie": ""
       },
@@ -709,6 +691,24 @@
         "cookie": ""
       },
       "logo": "https://assets-prod.services.toffeelive.com/f_png,w_300,q_85/Ni61-JQBv9knK3AHcDYc/posters/c16e8633-6b2a-401a-9cd6-ac26a4fcdedb.webp"
+    },
+    {
+      "category_name": "Live TV",
+      "name": "Ekattor TV",
+      "link": "https://prod-linear-media.toffeelive.com/cdn/live/ekattor_tv/playlist.m3u8?edge-cache-token=Expires=1796054463~Starts=1796050863~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiYzk1MWE3ZGEtODFmYS00OTk5LTk2YjUtNzgyYmVjYzI0ZjNkIn0~Signature=Woc80QBRdGodzoVHkbeNIK5flyECbgQP5tPofQcz_u4bPPaqFOnF6QnohO_efjDVW5HYqMTCYbmPa8aB_VftDw",
+      "headers": {
+        "cookie": ""
+      },
+      "logo": "https://assets-prod.services.toffeelive.com/f_png,w_300,q_85/PS_La5oBNnOkwJLWLRN_/posters/e8c444fd-ee3b-4bf3-bb0a-f969bc295f82.png"
+    },
+    {
+      "category_name": "Live TV",
+      "name": "Sony Ten Sports 2 HD",
+      "link": "https://bldcmprod-cdn.toffeelive.com/cdn/live/sony_sports_2_hd/playlist.m3u8",
+      "headers": {
+        "cookie": ""
+      },
+      "logo": "https://assets-prod.services.toffeelive.com/f_png,w_300,q_85/sy5m-JQBv9knK3AHYTTk/posters/5e40bf0e-633f-4d37-a3b2-3d606f0ac19a.png"
     }
   ]
 }
